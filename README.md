@@ -94,16 +94,20 @@ plt.axis('off')
 ### Output :
 ### Step 1 : Load the image using imread() from cv2 module and Convert the image to grayscale
 
+<img width="299" height="393" alt="Screenshot 2026-11-17 224539" src="https://github.com/user-attachments/assets/618824b0-8763-4c5c-bd6c-f3d0a32fc63d" />
 
+<img width="285" height="390" alt="Screenshot 2026-11-17 224600" src="https://github.com/user-attachments/assets/65a4ee5c-8058-41a6-900e-0ed3e94a5ec6" />
 
 
 ### Step 2 : Using Canny operator from cv2, detect the edges of the image
 
+<img width="361" height="395" alt="Screenshot 2026-12-07 231105" src="https://github.com/user-attachments/assets/44315b94-05ac-45cc-8548-0dffcce3da42" />
 
 
 ### Step 4 : Using a for loop, draw the lines on the original image using the detected coordinates
 
 
+<img width="305" height="392" alt="Screenshot 2026-12-07 231129" src="https://github.com/user-attachments/assets/f6b084e6-32a8-4c63-926f-00a2e5397912" />
 
 
 ### Result :
